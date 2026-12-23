@@ -1,0 +1,21 @@
+{
+  "name": "n1-starfighter",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Procedural 3D N-1 Starfighter technical cutaway, exploded-view, and flight showcase built with Three.js and TypeScript.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/three": "^0.185.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
